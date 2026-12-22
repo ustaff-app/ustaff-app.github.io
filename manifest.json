@@ -1,0 +1,11 @@
+{
+  "version": "2.0.124.1",
+  "published_at": "2026-12-23T23:34:35Z",
+  "minimum_required_version": "1.0.0.0",
+  "package": {
+    "url": "https://ustaff-app.github.io/UStaff-2.0.124.1.zip",
+    "size": 36622836,
+    "sha256": "569d2920da84fa711c704569b2b529e548129b68214ab4d34f9fa1b87676d3df"
+  },
+  "signature": "9qTozsC18JbCQbnbaJd2XziScReT5OguKwoGvmXaRlpGaj8U8RNUEGDtt8pz6eH64VsQMb2DnUwlzeAaZtz3DQ=="
+}

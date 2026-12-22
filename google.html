@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вход в UStaff</title>
+  <meta name="description" content="Вход в UStaff через Discord.">
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script>try { document.documentElement.dataset.c = localStorage.getItem('utool-hue') || 'violet'; } catch {}</script>
+  <script defer src="./particles.js"></script>
+  <script defer src="./ascii.js"></script>
+  <script defer src="./glass.js"></script>
+  <script defer src="./site.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="./index.html"><img width="34" height="36" src="./logo.svg" alt="">UStaff</a>
+    <div class="tools"><a class="glass github" href="./UStaff-Setup.exe" download><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></svg>Скачать</a></div>
+  </header>
+  <nav class="glass" aria-label="Страницы">
+    <a href="./index.html">Обзор</a>
+    <a href="./features.html">Возможности</a>
+    <a href="./mascots.html">Маскоты</a>
+    <a href="./install.html">Установка</a>
+  </nav>
+  <main>
+
+<div class="wrap document-title"><div><h1>Вход в UStaff</h1><p>Войди через Discord, который записан за тобой в таблице состава.</p></div><div class="art" aria-hidden="true"><canvas id="ascii"></canvas></div></div>
+<section class="wrap topic last legal"><h2>Что дальше</h2>
+  <ul class="facts"><li><h3>1. Discord</h3><p>Нажми кнопку и подтверди вход. UStaff увидит только твой ник, аватар и ID.</p></li><li><h3>2. Проверка</h3><p>Если ты есть в составе, список админов придёт сам.</p></li><li><h3>3. Готово</h3><p>Вернись в программу, на вход даётся три минуты.</p></li></ul>
+  <p id="go" class="actions"><a class="glass primary" href="./install.html">Открой вход из программы UStaff</a></p>
+  <p id="say" role="status"></p>
+  <p id="google" hidden>Нет в составе бота или Discord не работает? <a href="#">Войти через Google</a>, нужен доступ к таблице.</p>
+</section>
+<script src="./google.js"></script>
+  </main>
+  <footer class="wrap">
+    <span>Сборка Fate. Нашли ошибку? Пишите в Discord: <b>fateik</b>.  Не связана с Valve, Facepunch и администрацией серверов. Ники на снимках выдуманы.</span>
+    <a href="./privacy.html">Данные</a>
+    <a href="./license.html">Лицензия</a>
+  </footer>
+</body>
+</html>

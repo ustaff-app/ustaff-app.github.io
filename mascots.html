@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Маскоты UStaff</title>
+  <meta name="description" content="Котик, Дух и Дракончик: маскоты UStaff, которые сидят поверх экрана и зовут на жалобу.">
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script>try { document.documentElement.dataset.c = localStorage.getItem('utool-hue') || 'violet'; } catch {}</script>
+  <script defer src="./particles.js"></script>
+  <script defer src="./ascii.js"></script>
+  <script defer src="./glass.js"></script>
+  <script defer src="./site.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="./index.html"><img width="34" height="36" src="./logo.svg" alt="">UStaff</a>
+    <div class="tools"><a class="glass github" href="./UStaff-Setup.exe" download><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></svg>Скачать</a></div>
+  </header>
+  <nav class="glass" aria-label="Страницы">
+    <a href="./index.html">Обзор</a>
+    <a href="./features.html">Возможности</a>
+    <a href="./mascots.html" aria-current="page">Маскоты</a>
+    <a href="./install.html">Установка</a>
+  </nav>
+  <main>
+
+<div class="wrap document-title"><div><h1>Маскоты</h1><p>Напарник сидит поверх экрана и зовёт, когда кто-то просит админа. Нажми на любого, он что-нибудь скажет.</p></div><div class="art" aria-hidden="true"><canvas id="ascii"></canvas></div></div>
+<section class="wrap pets"><div class="panel">
+  <button type="button" class="pet"><span class="bubble">Кузя: где админы?</span><img src="./img/cat-violet.webp" data-pet="cat" alt=""><strong>Котик</strong></button>
+  <button type="button" class="pet"><span class="bubble">Лимон: меня рдмнули у спавна</span><img src="./img/ghost-violet.webp" data-pet="ghost" alt=""><strong>Дух</strong></button>
+  <button type="button" class="pet"><span class="bubble">Ура, ещё одна жалоба!</span><img src="./img/dragon-violet.webp" data-pet="dragon" alt=""><strong>Дракончик</strong></button>
+  <div class="hue" role="group" aria-label="Цвет темы"><button type="button" data-hue="violet" style="--b:#a86bff" aria-label="Фиолетовый" title="Фиолетовый" aria-pressed="true"></button><button type="button" data-hue="pink" style="--b:#ff6fc3" aria-label="Розовый" title="Розовый" aria-pressed="false"></button><button type="button" data-hue="blue" style="--b:#4f86ff" aria-label="Синий" title="Синий" aria-pressed="false"></button><button type="button" data-hue="teal" style="--b:#22cdbd" aria-label="Бирюзовый" title="Бирюзовый" aria-pressed="false"></button><button type="button" data-hue="red" style="--b:#f2405a" aria-label="Красный" title="Красный" aria-pressed="false"></button><button type="button" data-hue="green" style="--b:#5fc64a" aria-label="Зелёный" title="Зелёный" aria-pressed="false"></button><button type="button" data-hue="black" style="--b:#5a5a62" aria-label="Чёрный" title="Чёрный" aria-pressed="false"></button></div>
+</div></section>
+<section class="wrap topic last"><h2>Что он умеет</h2>
+  <ul class="facts"><li><h3>Зовёт на жалобу</h3><p>Показывает ник и текст сообщения, даже если окно UStaff закрыто игрой.</p></li><li><h3>Радуется за тебя</h3><p>Напишешь в чат «решено», и он тебя похвалит.</p></li><li><h3>Здоровается</h3><p>При запуске, и ночью тоже: «Не спишь? Я с тобой!»</p></li><li><h3>Открывает UStaff</h3><p>Один клик по маскоту, и окно программы уже перед тобой.</p></li><li><h3>Стоит, где поставишь</h3><p>Перетащи его мышкой. Место запомнится.</p></li><li><h3>Меняется вместе с темой</h3><p>Выбираешь цвет в UStaff, и маскот перекрашивается сам.</p></li><li><h3>Меню на правой кнопке</h3><p>Там выбирают персонажа или убирают его до следующего запуска.</p></li><li><h3>Не мешает играть</h3><p>Не забирает мышь и клавиатуру у игры. Виден, если GMod в окне или в окне без рамки.</p></li></ul>
+</section>
+  </main>
+  <footer class="wrap">
+    <span>Сборка Fate. Нашли ошибку? Пишите в Discord: <b>fateik</b>.  Не связана с Valve, Facepunch и администрацией серверов. Ники на снимках выдуманы.</span>
+    <a href="./privacy.html">Данные</a>
+    <a href="./license.html">Лицензия</a>
+  </footer>
+</body>
+</html>

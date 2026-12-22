@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Данные и конфиденциальность UStaff</title>
+  <meta name="description" content="Что UStaff делает с данными Google.">
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script>try { document.documentElement.dataset.c = localStorage.getItem('utool-hue') || 'violet'; } catch {}</script>
+  <script defer src="./particles.js"></script>
+  <script defer src="./ascii.js"></script>
+  <script defer src="./glass.js"></script>
+  <script defer src="./site.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="./index.html"><img width="34" height="36" src="./logo.svg" alt="">UStaff</a>
+    <div class="tools"><a class="glass github" href="./UStaff-Setup.exe" download><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></svg>Скачать</a></div>
+  </header>
+  <nav class="glass" aria-label="Страницы">
+    <a href="./index.html">Обзор</a>
+    <a href="./features.html">Возможности</a>
+    <a href="./mascots.html">Маскоты</a>
+    <a href="./install.html">Установка</a>
+  </nav>
+  <main>
+
+<div class="wrap document-title"><div><h1>Данные</h1><p>Что UStaff делает с доступом к Google и где что хранится.</p></div><div class="art" aria-hidden="true"><canvas id="ascii"></canvas></div></div>
+<section class="wrap topic first legal"><h2>Коротко</h2>
+  <ul class="facts"><li><h3>Зачем доступ</h3><p>Читать одну рабочую таблицу, которую ты сам выбираешь при входе. Менять её программа не умеет.</p></li><li><h3>Где хранится</h3><p>Вход сохраняется только на твоём компьютере, в зашифрованном виде.</p></li><li><h3>Кому передаётся</h3><p>Никому. Своего сервера у UStaff нет, состав проверяет скрипт в Google.</p></li></ul>
+</section>
+<section class="wrap topic last legal"><h2>Подробно</h2><div class="paper">
+  <p>Политика конфиденциальности UStaff, 22 декабря 2026</p>
+  <p>UStaff просит у Google доступ только к файлам, которые ты выбрал при входе (auth/drive.file). Остальные таблицы и файлы программа не видит. Google разрешает для них и чтение, и запись, но UStaff только читает: запись в программе отключена.</p>
+  <p>Ключ входа, настройки и история отмены лежат на твоём компьютере. Ключ входа зашифрован средствами Windows. Автор программы не получает ни ключ, ни содержимое таблиц.</p>
+  <p>Данные Google не продаются, не используются для рекламы и не идут на обучение ИИ. UStaff соблюдает <a href="https://developers.google.com/terms/api-services-user-data-policy">правила Google API Services User Data Policy</a>, включая требования Limited Use.</p>
+  <p>Чтобы открыться внутри игры, UStaff кладёт в папку Garry’s Mod файлы lua/menu/ustaff.lua и html/ustaff.html, папку data/ustaff и дописывает одну строку в lua/menu/menu.lua. «Удалить UStaff» всё это убирает.</p>
+  <p>При входе через Discord UStaff получает только твой ник, аватар и ID (право identify), пароль и сообщения он не видит. Скрипт Google, который ведёт автор сборки, сверяет ID с таблицей состава и отдаёт программе ники, SteamID и ранги админов. Сам ID скрипт не сохраняет: он записан в пропуске, который лежит на твоём компьютере. Отозвать доступ можно в Discord: «Настройки», «Авторизованные приложения».</p>
+  <p>Чтобы убрать доступ, выйди из Google в UStaff и удали приложение на странице <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</p>
+  <p>Вопросы: Discord <b>fateik</b>.</p>
+</div></section>
+  </main>
+  <footer class="wrap">
+    <span>Сборка Fate. Нашли ошибку? Пишите в Discord: <b>fateik</b>.  Не связана с Valve, Facepunch и администрацией серверов. Ники на снимках выдуманы.</span>
+    <a href="./privacy.html">Данные</a>
+    <a href="./license.html">Лицензия</a>
+  </footer>
+</body>
+</html>

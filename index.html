@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UStaff, сборка Fate</title>
+  <meta name="description" content="UStaff для администраторов Garry’s Mod: чат и консоль в одном окне, готовые ответы на жалобы, досье игроков, наказания по пункту правил и маскот поверх игры.">
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script>try { document.documentElement.dataset.c = localStorage.getItem('utool-hue') || 'violet'; } catch {}</script>
+  <script defer src="./particles.js"></script>
+  <script defer src="./ascii.js"></script>
+  <script defer src="./glass.js"></script>
+  <script defer src="./site.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="./index.html"><img width="34" height="36" src="./logo.svg" alt="">UStaff</a>
+    <div class="tools"><a class="glass github" href="./UStaff-Setup.exe" download><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></svg>Скачать</a></div>
+  </header>
+  <nav class="glass" aria-label="Страницы">
+    <a href="./index.html" aria-current="page">Обзор</a>
+    <a href="./features.html">Возможности</a>
+    <a href="./mascots.html">Маскоты</a>
+    <a href="./install.html">Установка</a>
+  </nav>
+  <main>
+
+<section class="hero" aria-labelledby="name"><div class="wrap stage">
+  <div class="intro">
+    <div class="platform"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M1 4l9-1.3v8.5H1zm10.5-1.5L23 1v10.2H11.5zM1 12.6h9v8.6L1 20zm10.5 0H23V23l-11.5-1.6z"/></svg>Windows x64, сборка Fate</div>
+    <h1 id="name">UStaff</h1>
+    <p>Помощник для администраторов <strong>Garry’s Mod</strong>. Показывает чат и консоль, подсказывает пункт правил и готовит ответ на жалобу.</p>
+    <div class="actions"><a class="glass primary" href="./UStaff-Setup.exe" download><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></svg>Скачать UStaff</a><a class="glass" href="./features.html">Все функции</a></div>
+  </div>
+  <div class="art" aria-hidden="true"><canvas id="ascii"></canvas></div>
+</div></section>
+<section class="wrap features home-end" aria-labelledby="main">
+  <h2 id="main">Самое нужное</h2>
+  <div class="panel">
+    <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/></svg><h3>Ответы на жалобы</h3><p>UStaff узнаёт в чате РДМ, NLR, проп-блок и другие жалобы, находит пункт правил и пишет ответ. Отправляешь ты, одним кликом.</p></article>
+    <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><h3>Досье игрока</h3><p>Нажми на строку в чате и увидишь сообщения, убийства, смерти, NLR, свои наказания и заметку об игроке.</p></article>
+    <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v5l3 2"/></svg><h3>Наказания и история</h3><p>Введи пункт правил, и UStaff подставит наказание и срок. Команда видна до отправки, а потом остаётся в истории.</p></article>
+  </div>
+  <figure class="screen"><img src="./img/main.webp" width="1114" height="756" loading="lazy" alt="Окно UStaff: лента чата с уровнями админов и метками нарушителей, под ней готовый ответ на жалобу"></figure>
+</section>
+  </main>
+  <footer class="wrap">
+    <span>Сборка Fate. Нашли ошибку? Пишите в Discord: <b>fateik</b>.  Не связана с Valve, Facepunch и администрацией серверов. Ники на снимках выдуманы.</span>
+    <a href="./privacy.html">Данные</a>
+    <a href="./license.html">Лицензия</a>
+  </footer>
+</body>
+</html>

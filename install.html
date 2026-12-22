@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Установка UStaff</title>
+  <meta name="description" content="Как установить сборку UStaff и что делать, если что-то не работает.">
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script>try { document.documentElement.dataset.c = localStorage.getItem('utool-hue') || 'violet'; } catch {}</script>
+  <script defer src="./particles.js"></script>
+  <script defer src="./ascii.js"></script>
+  <script defer src="./glass.js"></script>
+  <script defer src="./site.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="./index.html"><img width="34" height="36" src="./logo.svg" alt="">UStaff</a>
+    <div class="tools"><a class="glass github" href="./UStaff-Setup.exe" download><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></svg>Скачать</a></div>
+  </header>
+  <nav class="glass" aria-label="Страницы">
+    <a href="./index.html">Обзор</a>
+    <a href="./features.html">Возможности</a>
+    <a href="./mascots.html">Маскоты</a>
+    <a href="./install.html" aria-current="page">Установка</a>
+  </nav>
+  <main>
+
+<div class="wrap document-title"><div><h1>Установка</h1><p>Установщик на 35 МБ. Прав администратора не просит, дальше UStaff обновляется сам.</p></div><div class="art" aria-hidden="true"><canvas id="ascii"></canvas></div></div>
+<section class="wrap install"><h2>Три шага</h2><ol>
+  <li><h3>Скачай установщик</h3><p><a href="./UStaff-Setup.exe" download>UStaff-Setup.exe</a>, открой его и нажми «Установить».</p></li>
+  <li><h3>Открой ярлык UStaff</h3><p>Он появится на рабочем столе. Программа откроется вместе с маскотом.</p></li>
+  <li><h3>Запусти Garry’s Mod</h3><p>UStaff найдёт игру сам. Если она уже открыта, тоже найдёт.</p></li>
+</ol></section>
+<section class="wrap topic last"><h2>Вопросы</h2><div class="faq">
+  <details><summary>Windows пишет «Система Windows защитила компьютер»</summary><p>У UStaff нет платной цифровой подписи, поэтому Windows предупреждает. Запускай, только если скачал установщик отсюда и доверяешь сборке.</p></details>
+  <details><summary>Окно UStaff не открывается</summary><p>Скорее всего, нет WebView2. В Windows 11 он уже есть, для Windows 10 его можно скачать с сайта Microsoft.</p></details>
+  <details><summary>Маскота не видно в игре</summary><p>Поставь в GMod режим «в окне» или «окно без рамки». Поверх обычного полного экрана Windows его не покажет.</p></details>
+  <details><summary>Может ли UStaff сам кого-то наказать?</summary><p>Нет. Команда уходит только после твоего клика или горячей клавиши, а перед наказанием видно, что именно отправится.</p></details>
+  <details><summary>Работает ли на других серверах?</summary><p>Чат, досье и свои кнопки работают. Правила, ответы и команды наказаний сделаны под UmbrellaRP.</p></details>
+  <details><summary>Куда уходят данные?</summary><p>Заметки, история и настройки хранятся на твоём компьютере. Вход через Discord нужен только для проверки, есть ли ты в составе, подробности на странице <a href="./privacy.html">«Данные»</a>. Таблицу программа читает, но не меняет.</p></details>
+  <details><summary>Как обновить?</summary><p>Ничего делать не нужно: при запуске UStaff сам скачает новую версию и перезапустится. Если версия вышла, пока ты работаешь, появится сообщение, а обновить можно в настройках.</p></details>
+  <details><summary>Нашёл ошибку, куда писать?</summary><p>В Discord: fateik. Напиши, что делал и что пошло не так, лучше со скриншотом.</p></details>
+  <details><summary>Как удалить?</summary><p>Через «Параметры Windows», «Приложения», UStaff. Настройки и заметки останутся.</p></details>
+</div></section>
+  </main>
+  <footer class="wrap">
+    <span>Сборка Fate. Нашли ошибку? Пишите в Discord: <b>fateik</b>.  Не связана с Valve, Facepunch и администрацией серверов. Ники на снимках выдуманы.</span>
+    <a href="./privacy.html">Данные</a>
+    <a href="./license.html">Лицензия</a>
+  </footer>
+</body>
+</html>
