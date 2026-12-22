@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вход в UStaff</title>
+  <meta name="description" content="Вход и регистрация в UStaff.">
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script>try { document.documentElement.dataset.c = localStorage.getItem('utool-hue') || 'violet'; } catch {}</script>
+  <script defer src="./particles.js"></script>
+  <script defer src="./ascii.js"></script>
+  <script defer src="./glass.js"></script>
+  <script defer src="./site.js"></script>
+  <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*.html"},{"not":{"href_matches":"/account.html"}}]},"eagerness":"moderate"}]}</script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="./index.html"><img width="34" height="36" src="./logo.svg" alt="">UStaff</a>
+    <div class="tools"><a class="glass github" href="./UStaff-Setup.exe" download aria-label="Скачать UStaff"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></svg><span class="dl">Скачать</span></a><a class="glass github" id="me" href="./account.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Войти</a></div>
+  </header>
+  <nav class="glass" aria-label="Страницы">
+    <a href="./index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Обзор</a>
+    <a href="./features.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Возможности</a>
+    <a href="./mascots.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21v-9L4 4l5 4h6l5-4-1 8v9zM9 14h.01M15 14h.01"/></svg>Маскоты</a>
+    <a href="./install.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>Установка</a>
+  </nav>
+  <main>
+
+<section class="wrap enter"><div class="art" aria-hidden="true"><canvas id="ascii"></canvas></div><div><h1>Аккаунт</h1><p class="under">Один логин для сайта и программы.</p>
+<div class="account" id="account" data-page="login"><noscript>Для аккаунта нужен JavaScript.</noscript></div></div></section>
+<script src="./account.js"></script>
+  </main>
+  <footer class="wrap">
+    <span>Сборка Fate. Нашли ошибку? Пишите в Discord: <b>fateik</b>.  Не связана с Valve, Facepunch и администрацией серверов. Ники на снимках выдуманы.</span>
+    <a href="./privacy.html">Данные</a>
+    <a href="./license.html">Лицензия</a>
+  </footer>
+</body>
+</html>

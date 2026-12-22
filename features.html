@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Возможности UStaff</title>
+  <meta name="description" content="Все функции сборки UStaff: чат, досье, наказания, правила UmbrellaRP, компактный режим, горячие клавиши и опрос по SteamID.">
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script>try { document.documentElement.dataset.c = localStorage.getItem('utool-hue') || 'violet'; } catch {}</script>
+  <script defer src="./particles.js"></script>
+  <script defer src="./ascii.js"></script>
+  <script defer src="./glass.js"></script>
+  <script defer src="./site.js"></script>
+  <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*.html"},{"not":{"href_matches":"/account.html"}}]},"eagerness":"moderate"}]}</script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="./index.html"><img width="34" height="36" src="./logo.svg" alt="">UStaff</a>
+    <div class="tools"><a class="glass github" href="./UStaff-Setup.exe" download aria-label="Скачать UStaff"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></svg><span class="dl">Скачать</span></a><a class="glass github" id="me" href="./account.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Войти</a></div>
+  </header>
+  <nav class="glass" aria-label="Страницы">
+    <a href="./index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Обзор</a>
+    <a href="./features.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Возможности</a>
+    <a href="./mascots.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21v-9L4 4l5 4h6l5-4-1 8v9zM9 14h.01M15 14h.01"/></svg>Маскоты</a>
+    <a href="./install.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>Установка</a>
+  </nav>
+  <main>
+
+<div class="wrap document-title"><div><h1>Возможности</h1><p>Всё, что умеет сборка. Сам UStaff ничего не отправляет: любая команда уходит только после твоего клика или горячей клавиши.</p></div><div class="art" aria-hidden="true"><canvas id="ascii"></canvas></div></div>
+<section class="wrap topic first" id="chat"><h2>Чат</h2><p>Консоль и чат игры в одном окне, с кнопками на каждый день.</p>
+  <ul class="facts"><li><h3>Чат без лишнего</h3><p>Консоль и чат в разных лентах, поиск по ним на Ctrl+F.</p></li><li><h3>Быстрые кнопки</h3><p>«Привет», «Иду», «Ожидайте» и твои собственные. Команду можно вставить в строку и поправить: Shift и клик.</p></li><li><h3>Бан, откуп или прощение?</h3><p>Одна кнопка спрашивает пострадавшего в чате, что делать с нарушителем.</p></li><li><h3>Фразы не повторяются</h3><p>На одну кнопку можно записать несколько вариантов, UStaff их чередует.</p></li><li><h3>Подсветка</h3><p>Слова из твоего списка, ссылки и IP-адреса сразу заметны в чате.</p></li><li><h3>Уровень админа</h3><p>Рядом с ником видно, например, 6 lvl. Уровни берутся из аккаунтов UStaff.</p></li><li><h3>Метка нарушителя</h3><p>Значок с числом показывает, сколько раз ты уже наказывал игрока.</p></li></ul>
+</section>
+<section class="wrap topic" id="players"><div class="lead"><div><h2>Досье игрока</h2><p>Нажми на строку в чате, и всё об этом игроке соберётся в одном окне.</p></div><figure class="screen"><img src="./img/card.webp" width="618" height="568" loading="lazy" alt="Досье игрока Шнырь: заметка, фильтры и лента событий"></figure></div><ul class="facts"><li><h3>Лента событий</h3><p>Сообщения, убийства, смерти, NLR и твои наказания. Можно оставить что-то одно.</p></li><li><h3>Заметка</h3><p>Напиши себе «уже предупреждал», и она останется с игроком и после перезапуска.</p></li><li><h3>Список игроков</h3><p>Все, кто писал в чат или попал в логи. Ищется по нику, SteamID и заметке.</p></li><li><h3>Копирование</h3><p>Ник, SteamID и ссылка на профиль Steam в один клик.</p></li></ul></section>
+<section class="wrap topic" id="punish"><div class="lead"><div><h2>Наказания</h2><p>Бан, мут, кик или пермач. UStaff соберёт команду сам и покажет её до отправки.</p></div><figure class="screen"><img src="./img/pun.webp" width="618" height="666" loading="lazy" alt="Окно наказания: пункты 1.8 и 1.17.1, сумма сроков 30 минут и готовая команда"></figure></div><ul class="facts"><li><h3>Несколько причин</h3><p>Добавляешь сразу несколько пунктов, и UStaff складывает минимальные сроки. Больше можно вписать самому.</p></li><li><h3>По ID</h3><p>Вставь SteamID, SteamID64 или ссылку на профиль с цифрами. Игрока не нужно искать в чате.</p></li><li><h3>Снять бан</h3><p>Из карточки игрока, с готовой или своей причиной. UStaff напомнит, что нужно разрешение старших.</p></li><li><h3>Срок по правилам</h3><p>Выбираешь пункт, и UStaff предлагает наказание и срок из правил.</p></li><li><h3>История</h3><p>Всё, что ты выдал через UStaff: за сегодня или за всё время, с поиском.</p></li><li><h3>Для отчёта</h3><p>Список наказаний копируется одной кнопкой.</p></li><li><h3>Повторы видно</h3><p>Прошлые наказания игрока показаны в его досье.</p></li></ul></section>
+<section class="wrap topic" id="rules"><div class="lead"><div><h2>Правила под рукой</h2><p>Открытые правила UmbrellaRP внутри программы, без вкладок в браузере.</p></div><figure class="screen"><img src="./img/rules.webp" width="1114" height="756" loading="lazy" alt="Раздел правил с поиском по слову fear"></figure></div><ul class="facts"><li><h3>Поиск</h3><p>По номеру пункта или по словам, например «1.17» или «оскорбление».</p></li><li><h3>Сразу к делу</h3><p>Рядом с пунктом есть кнопки «Копировать» и «Наказать».</p></li></ul></section>
+<section class="wrap topic" id="look"><h2>Вид и удобство</h2>
+  <ul class="facts"><li><h3>Окно внутри игры</h3><p>Открой Garry’s Mod, потом UStaff: он подключится и откроется прямо в игре. Insert прячет и открывает окно, клавишу можно сменить в настройках.</p></li><li><h3>Компактный режим</h3><p>Окно сжимается до узкой полоски, чтобы стоять рядом с игрой.</p></li><li><h3>Семь цветов</h3><p>Фиолетовый, розовый, синий, бирюзовый, красный, зелёный и чёрный.</p></li><li><h3>Прозрачное окно</h3><p>Сквозь окно видно то, что за ним, размытым, как через матовое стекло. Сила меняется ползунком.</p></li><li><h3>Свой фон</h3><p>Любая картинка с компьютера, затемнение ползунком и стеклянные панели.</p></li><li><h3>Поиск по всему</h3><p>Ctrl+K находит кнопку, игрока, раздел или пункт правил.</p></li><li><h3>Маскот</h3><p>Сидит поверх экрана и зовёт на жалобы. <a href="./mascots.html">Познакомиться</a></p></li><li><h3>Опрос по SteamID</h3><p>Вставь список SteamID, и UStaff сам пробьёт каждого через ba info, соберёт часы и баллы, посчитает топ дня и план. Открывается с 5 lvl.</p></li></ul>
+</section>
+<section class="wrap topic last" id="keys"><h2>Горячие клавиши</h2><p>Работают, когда открыто окно UStaff.</p>
+  <dl class="keys panel"><div><dt><kbd>Insert</kbd></dt><dd>Открыть или спрятать UStaff в игре</dd></div><div><dt><kbd>Ctrl+K</kbd></dt><dd>Поиск по всему</dd></div><div><dt><kbd>Ctrl+1…9</kbd></dt><dd>Быстрые кнопки</dd></div><div><dt><kbd>Ctrl+J</kbd></dt><dd>Наказать выбранного игрока</dd></div><div><dt><kbd>Ctrl+M</kbd></dt><dd>Компактный режим</dd></div><div><dt><kbd>Ctrl+F</kbd></dt><dd>Поиск по чату</dd></div></dl>
+</section>
+  </main>
+  <footer class="wrap">
+    <span>Сборка Fate. Нашли ошибку? Пишите в Discord: <b>fateik</b>.  Не связана с Valve, Facepunch и администрацией серверов. Ники на снимках выдуманы.</span>
+    <a href="./privacy.html">Данные</a>
+    <a href="./license.html">Лицензия</a>
+  </footer>
+</body>
+</html>
